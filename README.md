@@ -135,6 +135,6 @@ MIT License - see LICENSE file for details
 
 ## Support
 
-- 📖 Documentation: [GitHub Wiki](https://github.com/alan-thomas-shaji/quickstart-cli/)
+- 📖 Documentation: [GitHub Wiki](https://github.com/alan-thomas-shaji/quickstart-cli/) P.S This does not exist anymore just me being a visionary XD
 - 🐛 Issues: [GitHub Issues](https://github.com/alan-thomas-shaji/quickstart-cli/issues)
 <!-- - 💬 Discussions: [GitHub Discussions](https://github.com/alan-thomas-shaji/quickstart-cli/discussions) -->
