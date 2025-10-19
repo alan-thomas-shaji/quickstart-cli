@@ -1,0 +1,42 @@
+{
+  "name": "quickstart-cli",
+  "version": "1.0.0",
+  "description": "A zero-configuration command-line tool that bootstraps full-stack and single-tech projects",
+  "main": "index.js",
+  "bin": {
+    "quickstart": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "boilerplate",
+    "template",
+    "fullstack",
+    "react",
+    "vue",
+    "express",
+    "flask",
+    "quickstart"
+  ],
+  "author": "QuickStart CLI",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "inquirer": "^9.2.12",
+    "chalk": "^4.1.2",
+    "execa": "^8.0.1",
+    "fs-extra": "^11.1.1",
+    "ora": "^7.0.1",
+    "which": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/quickstart-cli.git"
+  }
+}

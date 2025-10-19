@@ -1,0 +1,13 @@
+{
+  "name": "test-template",
+  "version": "1.0.0",
+  "description": "A test template for quickstart",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo 'Test server running'",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
