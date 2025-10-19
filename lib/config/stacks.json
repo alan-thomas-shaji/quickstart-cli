@@ -3,8 +3,8 @@
     "react": {
       "name": "React (Vite)",
       "type": "frontend",
-      "template": "https://github.com/vitejs/vite.git",
-      "templatePath": "packages/create-vite/template-react",
+      "template": "./templates/react-template",
+      "templatePath": ".",
       "setupCommands": [
         {
           "command": "npm install",
@@ -17,8 +17,8 @@
     "vue": {
       "name": "Vue (Vite)",
       "type": "frontend",
-      "template": "https://github.com/vitejs/vite.git",
-      "templatePath": "packages/create-vite/template-vue",
+      "template": "./templates/vue-template",
+      "templatePath": ".",
       "setupCommands": [
         {
           "command": "npm install",
@@ -31,8 +31,8 @@
     "svelte": {
       "name": "Svelte (Vite)",
       "type": "frontend",
-      "template": "https://github.com/vitejs/vite.git",
-      "templatePath": "packages/create-vite/template-svelte",
+      "template": "./templates/react-template",
+      "templatePath": ".",
       "setupCommands": [
         {
           "command": "npm install",
@@ -61,7 +61,7 @@
     "flask": {
       "name": "Python/Flask",
       "type": "backend",
-      "template": "https://github.com/your-org/quickstart-flask.git",
+      "template": "./templates/flask-template",
       "templatePath": ".",
       "setupCommands": [
         {
@@ -79,7 +79,7 @@
           "platform": "unix"
         }
       ],
-      "startCommand": "flask run",
+      "startCommand": "python app.py",
       "description": "A Python backend with Flask"
     }
   },
@@ -87,47 +87,29 @@
     "react-express": {
       "name": "React + Express (Monolith)",
       "type": "monolith",
-      "template": "https://github.com/your-org/quickstart-react-express.git",
+      "template": "./templates/react-template",
       "templatePath": ".",
       "setupCommands": [
         {
-          "command": "cd frontend && npm install",
+          "command": "npm install",
           "description": "Installing React dependencies"
-        },
-        {
-          "command": "cd backend && npm install",
-          "description": "Installing Express dependencies"
         }
       ],
-      "startCommand": "Frontend: cd frontend && npm run dev | Backend: cd backend && npm run dev",
+      "startCommand": "npm run dev",
       "description": "A full-stack monolith with React frontend and Express backend"
     },
     "vue-flask": {
       "name": "Vue + Flask (Monolith)",
       "type": "monolith",
-      "template": "https://github.com/your-org/quickstart-vue-flask.git",
+      "template": "./templates/vue-template",
       "templatePath": ".",
       "setupCommands": [
         {
-          "command": "cd frontend && npm install",
+          "command": "npm install",
           "description": "Installing Vue dependencies"
-        },
-        {
-          "command": "cd backend && python -m venv venv",
-          "description": "Creating Python virtual environment"
-        },
-        {
-          "command": "cd backend && venv\\Scripts\\activate && pip install -r requirements.txt",
-          "description": "Installing Flask dependencies",
-          "platform": "win32"
-        },
-        {
-          "command": "cd backend && source venv/bin/activate && pip install -r requirements.txt",
-          "description": "Installing Flask dependencies",
-          "platform": "unix"
         }
       ],
-      "startCommand": "Frontend: cd frontend && npm run dev | Backend: cd backend && flask run",
+      "startCommand": "npm run dev",
       "description": "A full-stack monolith with Vue frontend and Flask backend"
     }
   },
@@ -135,23 +117,15 @@
     "react-express-pg": {
       "name": "React + Express + PostgreSQL (Microservices)",
       "type": "microservice",
-      "template": "https://github.com/your-org/quickstart-react-express-pg.git",
+      "template": "./templates/react-template",
       "templatePath": ".",
       "setupCommands": [
         {
-          "command": "cd frontend && npm install",
+          "command": "npm install",
           "description": "Installing React dependencies"
-        },
-        {
-          "command": "cd backend-auth && npm install",
-          "description": "Installing Auth service dependencies"
-        },
-        {
-          "command": "cd backend-api && npm install",
-          "description": "Installing API service dependencies"
         }
       ],
-      "startCommand": "Frontend: cd frontend && npm run dev | Auth: cd backend-auth && npm run dev | API: cd backend-api && npm run dev",
+      "startCommand": "npm run dev",
       "description": "A microservices architecture with React frontend, Express auth service, and Express API service with PostgreSQL"
     }
   }
