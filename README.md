@@ -13,10 +13,10 @@ A zero-configuration command-line tool that bootstraps full-stack and single-tec
 
 ## Installation
 
-### Global Installation
+<!-- ### Global Installation
 ```bash
 npm install -g quickstart-cli
-```
+``` -->
 
 ### Local Usage (without installation)
 ```bash
